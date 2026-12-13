@@ -9,7 +9,8 @@ Un dock pour Mac, plus complet que celui de macOS : tes apps, tes widgets, tes d
 ## Ce que fait Quai
 
 - **Tes apps**, avec pastilles de notification, aperçu des fenêtres au survol et groupes d'apps.
-- **Des widgets** : météo, agenda, musique, minuteur, batterie, système, rappels et état de tes sites.
+- **Des widgets en cartes de verre** : météo, agenda, musique, horloge, minuteur, batterie, système, rappels et état de tes sites.
+- **Un widget pour chaque app**, avec ses notifications et sa fenêtre en cours.
 - **Tes dossiers, documents, liens et pages web**, ouverts au-dessus du dock.
 - **Des profils** : un dock pour les cours, un autre pour le travail, avec un raccourci clavier pour changer.
 - **Un dock sur chaque écran**, ou seulement sur celui que tu choisis.
