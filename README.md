@@ -13,7 +13,7 @@ Un dock pour Mac, plus complet que celui de macOS : tes apps, tes widgets, tes d
 - **Tes dossiers, documents, liens et pages web**, ouverts au-dessus du dock.
 - **Des profils** : un dock pour les cours, un autre pour le travail, avec un raccourci clavier pour changer.
 - **Un dock sur chaque écran**, ou seulement sur celui que tu choisis.
-- **Le lecteur de musique sur l'écran verrouillé.**
+- **Le lecteur de musique sur l'écran verrouillé**, avec les paroles qui défilent.
 
 ![Widgets dans le dock](captures/widgets.png)
 
@@ -39,7 +39,7 @@ Verre, verre teinté, dégradé ou ta propre image.
 
 Quai n'a ni compte, ni publicité, ni suivi. Tes réglages restent sur ton Mac. Chaque autorisation est facultative : sans elle, seule la fonction concernée est inactive.
 
-Quai se connecte à Internet seulement pour la météo, les pochettes d'album, et les sites que tu ajoutes toi-même.
+Quai se connecte à Internet seulement pour la météo, les pochettes d'album, les paroles (titre et artiste envoyés à lrclib.net quand le Mac est verrouillé), et les sites que tu ajoutes toi-même.
 
 Si Quai masque le Dock de macOS, tu peux le faire revenir à tout moment dans **Comportement**.
 
